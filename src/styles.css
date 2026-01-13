@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  background-color: black;
+  width: 570px;
+}
+
+.App {
+  font-family: sans-serif;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+h1 {
+  font-size: 60px;
+  color: wheat;
+}
+
+li {
+  list-style: none;
+}
+
+button {
+  width: 100px;
+  margin: 2px 0 2px 0;
+  background-color: black;
+  color: wheat;
+  border-radius: 15%;
+  border: 1px ridge white;
+}
+
+.hover-theme {
+  background-color: red;
+}
